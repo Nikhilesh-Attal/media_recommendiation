@@ -27,9 +27,9 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
+      <body className={`${geistSans.variable} ${geistMono.variable} antialiased min-h-screen flex flex-col`}>
         <Header />
-        <main className="flex-grow container mt-0 mx-0 px-0 py-0">{children}</main>
+        <main className="flex-grow mt-0 mx-0 px-0 py-0 overflow-x-hidden">{children}</main>
         <Footer />
       </body>
     </html>

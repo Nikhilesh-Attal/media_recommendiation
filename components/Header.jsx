@@ -6,7 +6,7 @@ export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
-    <nav className="bg-white border-gray-200 dark:bg-gray-900 shadow-md sticky top-0 z-50">
+    <nav className="bg-white border-gray-200 dark:bg-gray-900 shadow-md sticky w-full top-0 z-50">
       <div className="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
         {/* Left: Logo */}
         <span className="self-center text-2xl font-semibold whitespace-nowrap dark:text-white">
